@@ -2,11 +2,12 @@
 
 ## Ready
 - Module 1: Go Fundamentals
+- Module 2, part 1: goroutines, WaitGroups, mutexes, channels, `select`, context basics
 - Project 02: URL shortener
 - System design case study: URL shortener
 
 ## Planned, in suggested order
-1. **Advanced Go:** goroutines, channels, `select`, synchronisation, atomics, context, worker pools, pipelines, races, deadlocks, memory and GC, escape analysis, generics, reflection, pprof
+1. **Advanced Go:** atomics, context in depth, worker pools, pipelines, races, deadlocks, memory and GC, escape analysis, generics, reflection, pprof
 2. **Testing and quality:** unit, integration, benchmarks, fuzzing, mocking
 3. **Backend:** REST, middleware, validation, authentication, authorization, password hashing, JWT, PostgreSQL, Redis, WebSockets, configuration, logging, rate limiting, pagination, uploads, API docs, architecture trade-offs
 4. **Databases:** SQL, transactions, indexing, migrations, pooling, query optimisation, caching

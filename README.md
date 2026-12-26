@@ -7,7 +7,7 @@
 
 A free, open-source course that teaches Go through programs you can run, exercises that are graded by tests, and projects.
 
-> **Status:** Module 1 (13 lessons), one project and one system design case study are ready. The other modules are [planned](ROADMAP.md).
+> **Status:** Module 1 (13 lessons), the first 4 lessons of Module 2, one project and one system design case study are ready. The other modules are [planned](ROADMAP.md).
 
 ## Contents
 
@@ -66,6 +66,7 @@ go test ./exercises/01-installation
 |--------|----------|
 | [`00-roadmap/`](00-roadmap/README.md) | Where to start, based on your experience |
 | [`01-go-fundamentals/`](01-go-fundamentals/README.md) | Lessons |
+| [`02-advanced-go/`](02-advanced-go/README.md) | Concurrency lessons |
 | [`exercises/`](exercises) and [`solutions/`](solutions) | Graded practice |
 | [`05-system-design/`](05-system-design/case-studies/url-shortener.md) | Case study |
 | [`09-real-world-projects/`](09-real-world-projects/02-url-shortener/README.md) | Projects |
@@ -76,7 +77,7 @@ go test ./exercises/01-installation
 ```mermaid
 flowchart LR
   A[Fundamentals<br/>ready] --> P[URL shortener<br/>ready]
-  P --> B[Advanced Go<br/>planned]
+  P --> B[Advanced Go<br/>in progress]
   B --> C[Backend<br/>planned]
   C --> D[Data and testing<br/>planned]
   D --> E[System design<br/>one case study ready]
@@ -100,6 +101,13 @@ Fork the repository and tick these off.
 - [ ] [11. Error handling](01-go-fundamentals/11-error-handling/README.md)
 - [ ] [12. Packages and modules](01-go-fundamentals/12-packages-and-modules/README.md)
 - [ ] [13. Files, JSON and the standard library](01-go-fundamentals/13-files-json-and-stdlib/README.md)
+
+## Module 2: Advanced Go (in progress)
+
+- [ ] [Goroutines](02-advanced-go/01-goroutines/README.md)
+- [ ] [WaitGroups and Mutexes](02-advanced-go/02-waitgroups/README.md)
+- [ ] [Channels](02-advanced-go/03-channels/README.md)
+- [ ] [Select, Timeouts and Cancellation](02-advanced-go/04-select/README.md)
 
 ## Project
 

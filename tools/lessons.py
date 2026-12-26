@@ -31,7 +31,7 @@ def render(lesson: pathlib.Path) -> str:
 def main() -> None:
     check = "--check" in sys.argv
     problems = []
-    for source in sorted(ROOT.glob("01-go-fundamentals/*/main.go")):
+    for source in sorted(ROOT.glob("0[12]-*/*/main.go")):
         readme = source.parent / "README.md"
         new = render(source.parent)
         if new != readme.read_text():
