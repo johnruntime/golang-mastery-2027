@@ -7,7 +7,7 @@
 
 A free, open-source course that teaches Go through programs you can run, exercises that are graded by tests, and projects.
 
-> **Status:** Module 1 (13 lessons), the first 4 lessons of Module 2, one project and one system design case study are ready. The other modules are [planned](ROADMAP.md).
+> **Status:** Module 1 (13 lessons), 8 lessons of Module 2, two projects and one system design case study are ready. The other modules are [planned](ROADMAP.md).
 
 ## Contents
 
@@ -18,7 +18,8 @@ A free, open-source course that teaches Go through programs you can run, exercis
 - [Repository map](#repository-map)
 - [Learning path](#learning-path)
 - [Module 1: lessons and progress](#module-1-lessons-and-progress)
-- [Project](#project)
+- [Module 2: Advanced Go](#module-2-advanced-go-in-progress)
+- [Projects](#projects)
 - [System design](#system-design)
 - [Resources](#resources)
 - [Contributing and community](#contributing-and-community)
@@ -108,8 +109,14 @@ Fork the repository and tick these off.
 - [ ] [WaitGroups and Mutexes](02-advanced-go/02-waitgroups/README.md)
 - [ ] [Channels](02-advanced-go/03-channels/README.md)
 - [ ] [Select, Timeouts and Cancellation](02-advanced-go/04-select/README.md)
+- [ ] [Worker Pools](02-advanced-go/05-worker-pools/README.md)
+- [ ] [Fan-out and Fan-in](02-advanced-go/06-fan-in-fan-out/README.md)
+- [ ] [Race Conditions and Atomics](02-advanced-go/07-race-conditions/README.md)
+- [ ] [Deadlocks](02-advanced-go/08-deadlocks/README.md)
 
-## Project
+## Projects
+
+[Concurrent link checker](09-real-world-projects/01-cli-tool/README.md): a command-line tool built on a worker pool.
 
 [URL shortener](09-real-world-projects/02-url-shortener/README.md): a tested HTTP API built with the standard library.
 

@@ -129,4 +129,4 @@ Request deadlines for database and HTTP calls.
 
 ## What Comes Next
 
-Worker pools, fan-in and fan-out, and deadlocks come next. See the [roadmap](../../ROADMAP.md).
+[Worker Pools](../05-worker-pools/README.md)

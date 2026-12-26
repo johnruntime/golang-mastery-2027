@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+- Advanced Go: worker pools, fan-in/out, races, deadlocks
+- Concurrent link checker project
 - Advanced Go: four concurrency lessons
 - Module 1: 13 lessons with exercises and solutions
 - URL shortener project and system design case study

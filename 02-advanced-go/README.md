@@ -6,3 +6,9 @@ Finish [Module 1](../01-go-fundamentals/README.md) first.
 2. [WaitGroups and Mutexes](02-waitgroups/README.md)
 3. [Channels](03-channels/README.md)
 4. [Select, Timeouts and Cancellation](04-select/README.md)
+5. [Worker Pools](05-worker-pools/README.md)
+6. [Fan-out and Fan-in](06-fan-in-fan-out/README.md)
+7. [Race Conditions and Atomics](07-race-conditions/README.md)
+8. [Deadlocks](08-deadlocks/README.md)
+
+Then build the [link checker project](../09-real-world-projects/01-cli-tool/README.md).
