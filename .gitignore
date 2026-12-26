@@ -1,0 +1,7 @@
+# binaries and test output
+*.exe
+*.test
+*.out
+*.prof
+__pycache__/
+.env

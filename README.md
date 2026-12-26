@@ -1,1 +1,103 @@
 # go-course
+
+![Go Course banner: a stepped path from first program to system design](assets/banners/banner.svg)
+
+[![CI](https://github.com/john54343/go-course/actions/workflows/ci.yml/badge.svg)](https://github.com/john54343/go-course/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+A free, open-source course that teaches Go through programs you can run, exercises that are graded by tests, and projects.
+
+> **Status:** Module 1 (13 lessons), one project and one system design case study are ready. The other modules are [planned](ROADMAP.md).
+
+## Contents
+
+- [What you will learn](#what-you-will-learn)
+- [Prerequisites](#prerequisites)
+- [Quick start](#quick-start)
+- [Learning path](#learning-path)
+- [Module 1: lessons and progress](#module-1-lessons-and-progress)
+- [Project](#project)
+- [System design](#system-design)
+- [Resources](#resources)
+- [Contributing and community](#contributing-and-community)
+
+## What you will learn
+
+Available now:
+
+- Go syntax, types, collections, structs, interfaces and errors
+- Packages, modules, files and JSON
+- Building, testing and shutting down an HTTP service cleanly
+- Reasoning about capacity, caching and sharding for one worked system
+
+## Prerequisites
+
+Basic computer and terminal skills. No Go experience needed.
+
+## Quick start
+
+1. Install Go 1.25 or newer from [go.dev/dl](https://go.dev/dl/).
+2. Clone and run:
+
+```bash
+git clone https://github.com/john54343/go-course.git
+cd go-course/01-go-fundamentals/01-installation
+go run .
+```
+
+3. Do an exercise from the repository root. It fails until you complete the stub:
+
+```bash
+go test ./exercises/01-installation
+```
+
+## Learning path
+
+```mermaid
+flowchart LR
+  A[Fundamentals<br/>ready] --> P[URL shortener<br/>ready]
+  P --> B[Advanced Go<br/>planned]
+  B --> C[Backend<br/>planned]
+  C --> D[Data and testing<br/>planned]
+  D --> E[System design<br/>one case study ready]
+  E --> F[DevOps and security<br/>planned]
+```
+
+## Module 1: lessons and progress
+
+Fork the repository and tick these off.
+
+- [ ] [01. Installation and first program](01-go-fundamentals/01-installation/README.md)
+- [ ] [02. Variables, types and operators](01-go-fundamentals/02-variables-and-types/README.md)
+- [ ] [03. Control flow](01-go-fundamentals/03-control-flow/README.md)
+- [ ] [04. Functions](01-go-fundamentals/04-functions/README.md)
+- [ ] [05. Arrays and slices](01-go-fundamentals/05-arrays-and-slices/README.md)
+- [ ] [06. Maps](01-go-fundamentals/06-maps/README.md)
+- [ ] [07. Pointers](01-go-fundamentals/07-pointers/README.md)
+- [ ] [08. Structs and embedding](01-go-fundamentals/08-structs/README.md)
+- [ ] [09. Methods](01-go-fundamentals/09-methods/README.md)
+- [ ] [10. Interfaces](01-go-fundamentals/10-interfaces/README.md)
+- [ ] [11. Error handling](01-go-fundamentals/11-error-handling/README.md)
+- [ ] [12. Packages and modules](01-go-fundamentals/12-packages-and-modules/README.md)
+- [ ] [13. Files, JSON and the standard library](01-go-fundamentals/13-files-json-and-stdlib/README.md)
+
+## Project
+
+[URL shortener](09-real-world-projects/02-url-shortener/README.md): a tested HTTP API built with the standard library.
+
+## System design
+
+[Scaling a URL shortener](05-system-design/case-studies/url-shortener.md): estimates, caching, replication, sharding and failure cases.
+
+## Resources
+
+- [A Tour of Go](https://go.dev/tour/)
+- [Effective Go](https://go.dev/doc/effective_go) (older, but still useful for idiom)
+- [Standard library documentation](https://pkg.go.dev/std)
+- [Go blog](https://go.dev/blog/)
+
+## Contributing and community
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md). Questions and corrections go in [GitHub issues](https://github.com/john54343/go-course/issues). Report security problems as described in [SECURITY.md](SECURITY.md).
+
+Licensed under [MIT](LICENSE).

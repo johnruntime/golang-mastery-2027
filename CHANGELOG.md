@@ -1,0 +1,6 @@
+# Changelog
+
+## Unreleased
+- Module 1: 13 lessons with exercises and solutions
+- URL shortener project and system design case study
+- Lesson checker, CI and community files

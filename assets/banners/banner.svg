@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Go Course: from first program to system design">
+  <rect width="1200" height="300" fill="#0b2a3a"/>
+  <g stroke="#2dd4bf" stroke-width="3" fill="none" opacity="0.7">
+    <path d="M780 230 H860 V170 H940 V110 H1020 V60 H1110"/>
+  </g>
+  <g fill="#2dd4bf"><circle cx="780" cy="230" r="9"/><circle cx="860" cy="170" r="9"/><circle cx="940" cy="110" r="9"/><circle cx="1020" cy="60" r="9"/><circle cx="1110" cy="60" r="9"/></g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#ffffff">
+    <text x="70" y="140" font-size="76" font-weight="700">Go Course</text>
+    <text x="72" y="195" font-size="28" fill="#b6e3ea">From first program to system design</text>
+  </g>
+</svg>
