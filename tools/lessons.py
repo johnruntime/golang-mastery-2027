@@ -10,7 +10,7 @@ import subprocess
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-BLOCK = re.compile(r"<!-- (code|output) -->\n.*?<!-- end -->", re.S)
+BLOCK = re.compile(r"<!-- (code|test|output) -->\n.*?<!-- end -->", re.S)
 FENCE = re.compile(r"^```.*?^```|`[^`\n]*`", re.S | re.M)
 LINK = re.compile(r"\]\((?!https?://|#|mailto:)([^)#]+)[^)]*\)")
 
@@ -23,7 +23,12 @@ def render(lesson: pathlib.Path) -> str:
 
     def fill(match):
         kind = match.group(1)
-        lang, body = ("go", code) if kind == "code" else ("text", run.stdout)
+        if kind == "output":
+            lang, body = "text", run.stdout
+        elif kind == "test":
+            lang, body = "go", (lesson / "main_test.go").read_text()
+        else:
+            lang, body = "go", code
         return f"<!-- {kind} -->\n```{lang}\n{body.rstrip()}\n```\n<!-- end -->"
 
     return BLOCK.sub(fill, (lesson / "README.md").read_text())
@@ -32,7 +37,7 @@ def render(lesson: pathlib.Path) -> str:
 def main() -> None:
     check = "--check" in sys.argv
     problems = []
-    for source in sorted(ROOT.glob("0[12]-*/*/main.go")):
+    for source in sorted(ROOT.glob("0[126]-*/*/main.go")):
         readme = source.parent / "README.md"
         new = render(source.parent)
         if new != readme.read_text():

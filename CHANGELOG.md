@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Testing and Quality module
 - Advanced Go: memory, escape analysis, benchmarking and pprof (Module 2 complete)
 - Advanced Go: context, generics, reflection
 - Advanced Go: worker pools, fan-in/out, races, deadlocks
