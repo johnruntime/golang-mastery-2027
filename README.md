@@ -14,6 +14,8 @@ A free, open-source course that teaches Go through programs you can run, exercis
 - [What you will learn](#what-you-will-learn)
 - [Prerequisites](#prerequisites)
 - [Quick start](#quick-start)
+- [How to study a lesson](#how-to-study-a-lesson)
+- [Repository map](#repository-map)
 - [Learning path](#learning-path)
 - [Module 1: lessons and progress](#module-1-lessons-and-progress)
 - [Project](#project)
@@ -50,6 +52,24 @@ go run .
 ```bash
 go test ./exercises/01-installation
 ```
+
+## How to study a lesson
+
+1. Read the explanation.
+2. Run the program with `go run .` in the lesson folder, then change it and run it again.
+3. Complete the exercise until `go test` passes.
+4. Compare your answer with the one in `solutions/`.
+
+## Repository map
+
+| Folder | Contents |
+|--------|----------|
+| [`00-roadmap/`](00-roadmap/README.md) | Where to start, based on your experience |
+| [`01-go-fundamentals/`](01-go-fundamentals/README.md) | Lessons |
+| [`exercises/`](exercises) and [`solutions/`](solutions) | Graded practice |
+| [`05-system-design/`](05-system-design/case-studies/url-shortener.md) | Case study |
+| [`09-real-world-projects/`](09-real-world-projects/02-url-shortener/README.md) | Projects |
+| [`tools/`](tools) | Checks that lesson code and output stay correct |
 
 ## Learning path
 
