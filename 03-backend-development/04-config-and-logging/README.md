@@ -137,4 +137,4 @@ Any service deployed to more than one environment.
 
 ## What Comes Next
 
-See graceful shutdown in the [URL shortener](../../09-real-world-projects/02-url-shortener/README.md). Authentication is next on the [roadmap](../../ROADMAP.md).
+[Password Hashing](../05-password-hashing/README.md). See graceful shutdown in the [URL shortener](../../09-real-world-projects/02-url-shortener/README.md).

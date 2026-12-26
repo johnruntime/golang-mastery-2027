@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Backend part 2: authentication, authorization and rate limiting
 - Backend part 1: REST, middleware, validation, configuration and logging
 - Testing and Quality module
 - Advanced Go: memory, escape analysis, benchmarking and pprof (Module 2 complete)

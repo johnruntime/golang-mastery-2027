@@ -7,7 +7,7 @@
 
 A free, open-source course that teaches Go through programs you can run, exercises that are graded by tests, and projects.
 
-> **Status:** Module 1 (13 lessons), Module 2 (14 lessons), the first 4 lessons of Module 3 (backend), Module 6 (testing, 4 lessons), two projects and one system design case study are ready. The other modules are [planned](ROADMAP.md).
+> **Status:** Module 1 (13 lessons), Module 2 (14 lessons), the first 9 lessons of Module 3 (backend), Module 6 (testing, 4 lessons), two projects and one system design case study are ready. The other modules are [planned](ROADMAP.md).
 
 ## Contents
 
@@ -128,6 +128,11 @@ Fork the repository and tick these off.
 - [ ] [Middleware](03-backend-development/02-middleware/README.md)
 - [ ] [Request Validation and Error Responses](03-backend-development/03-validation-and-errors/README.md)
 - [ ] [Configuration and Structured Logging](03-backend-development/04-config-and-logging/README.md)
+- [ ] [Password Hashing](03-backend-development/05-password-hashing/README.md)
+- [ ] [Sessions and Cookies](03-backend-development/06-sessions/README.md)
+- [ ] [Signed Tokens and JWT](03-backend-development/07-jwt/README.md)
+- [ ] [Authorization](03-backend-development/08-authorization/README.md)
+- [ ] [Rate Limiting](03-backend-development/09-rate-limiting/README.md)
 
 ## Module 6: testing and quality
 
