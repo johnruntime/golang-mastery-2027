@@ -7,7 +7,7 @@
 
 A free, open-source course that teaches Go through programs you can run, exercises that are graded by tests, and projects.
 
-> **Status:** Module 1 (13 lessons), 11 lessons of Module 2, two projects and one system design case study are ready. The other modules are [planned](ROADMAP.md).
+> **Status:** Module 1 (13 lessons), Module 2 (14 lessons), two projects and one system design case study are ready. The other modules are [planned](ROADMAP.md).
 
 ## Contents
 
@@ -18,7 +18,7 @@ A free, open-source course that teaches Go through programs you can run, exercis
 - [Repository map](#repository-map)
 - [Learning path](#learning-path)
 - [Module 1: lessons and progress](#module-1-lessons-and-progress)
-- [Module 2: Advanced Go](#module-2-advanced-go-in-progress)
+- [Module 2: lessons and progress](#module-2-lessons-and-progress)
 - [Projects](#projects)
 - [System design](#system-design)
 - [Resources](#resources)
@@ -78,7 +78,7 @@ go test ./exercises/01-installation
 ```mermaid
 flowchart LR
   A[Fundamentals<br/>ready] --> P[URL shortener<br/>ready]
-  P --> B[Advanced Go<br/>in progress]
+  P --> B[Advanced Go<br/>ready]
   B --> C[Backend<br/>planned]
   C --> D[Data and testing<br/>planned]
   D --> E[System design<br/>one case study ready]
@@ -103,7 +103,7 @@ Fork the repository and tick these off.
 - [ ] [12. Packages and modules](01-go-fundamentals/12-packages-and-modules/README.md)
 - [ ] [13. Files, JSON and the standard library](01-go-fundamentals/13-files-json-and-stdlib/README.md)
 
-## Module 2: Advanced Go (in progress)
+## Module 2: lessons and progress
 
 - [ ] [Goroutines](02-advanced-go/01-goroutines/README.md)
 - [ ] [WaitGroups and Mutexes](02-advanced-go/02-waitgroups/README.md)
@@ -115,7 +115,9 @@ Fork the repository and tick these off.
 - [ ] [Deadlocks](02-advanced-go/08-deadlocks/README.md)
 - [ ] [Context in Depth](02-advanced-go/09-context/README.md)
 - [ ] [Generics](02-advanced-go/10-generics/README.md)
-- [ ] [Reflection](02-advanced-go/11-reflection/README.md)
+- [ ] [Reflection](02-advanced-go/11-reflection/README.md)- [ ] [Memory Allocation and Garbage Collection](02-advanced-go/12-memory-and-gc/README.md)
+- [ ] [Escape Analysis](02-advanced-go/13-escape-analysis/README.md)
+- [ ] [Benchmarking and Profiling with pprof](02-advanced-go/14-benchmarking-and-pprof/README.md)
 
 ## Projects
 
