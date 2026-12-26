@@ -7,7 +7,7 @@
 
 A free, open-source course that teaches Go through programs you can run, exercises that are graded by tests, and projects.
 
-> **Status:** Module 1 (13 lessons), Module 2 (14 lessons), Module 6 (testing, 4 lessons), two projects and one system design case study are ready. The other modules are [planned](ROADMAP.md).
+> **Status:** Module 1 (13 lessons), Module 2 (14 lessons), the first 4 lessons of Module 3 (backend), Module 6 (testing, 4 lessons), two projects and one system design case study are ready. The other modules are [planned](ROADMAP.md).
 
 ## Contents
 
@@ -19,6 +19,7 @@ A free, open-source course that teaches Go through programs you can run, exercis
 - [Learning path](#learning-path)
 - [Module 1: lessons and progress](#module-1-lessons-and-progress)
 - [Module 2: lessons and progress](#module-2-lessons-and-progress)
+- [Module 3: backend development](#module-3-backend-development-in-progress)
 - [Module 6: testing and quality](#module-6-testing-and-quality)
 - [Projects](#projects)
 - [System design](#system-design)
@@ -69,6 +70,7 @@ go test ./exercises/01-installation
 | [`00-roadmap/`](00-roadmap/README.md) | Where to start, based on your experience |
 | [`01-go-fundamentals/`](01-go-fundamentals/README.md) | Lessons |
 | [`02-advanced-go/`](02-advanced-go/README.md) | Concurrency lessons |
+| [`03-backend-development/`](03-backend-development/README.md) | Backend lessons |
 | [`06-testing-and-quality/`](06-testing-and-quality/README.md) | Testing lessons |
 | [`exercises/`](exercises) and [`solutions/`](solutions) | Graded practice |
 | [`05-system-design/`](05-system-design/case-studies/url-shortener.md) | Case study |
@@ -81,7 +83,7 @@ go test ./exercises/01-installation
 flowchart LR
   A[Fundamentals<br/>ready] --> P[URL shortener<br/>ready]
   P --> B[Advanced Go<br/>ready]
-  B --> C[Backend<br/>planned]
+  B --> C[Backend<br/>in progress]
   C --> D[Testing ready<br/>data planned]
   D --> E[System design<br/>one case study ready]
   E --> F[DevOps and security<br/>planned]
@@ -120,6 +122,13 @@ Fork the repository and tick these off.
 - [ ] [Reflection](02-advanced-go/11-reflection/README.md)- [ ] [Memory Allocation and Garbage Collection](02-advanced-go/12-memory-and-gc/README.md)
 - [ ] [Escape Analysis](02-advanced-go/13-escape-analysis/README.md)
 - [ ] [Benchmarking and Profiling with pprof](02-advanced-go/14-benchmarking-and-pprof/README.md)
+## Module 3: backend development (in progress)
+
+- [ ] [REST API Design and Routing](03-backend-development/01-rest-api/README.md)
+- [ ] [Middleware](03-backend-development/02-middleware/README.md)
+- [ ] [Request Validation and Error Responses](03-backend-development/03-validation-and-errors/README.md)
+- [ ] [Configuration and Structured Logging](03-backend-development/04-config-and-logging/README.md)
+
 ## Module 6: testing and quality
 
 - [ ] [Unit and Table-Driven Tests](06-testing-and-quality/01-unit-testing/README.md)
