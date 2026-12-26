@@ -11,6 +11,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BLOCK = re.compile(r"<!-- (code|output) -->\n.*?<!-- end -->", re.S)
+FENCE = re.compile(r"^```.*?^```|`[^`\n]*`", re.S | re.M)
 LINK = re.compile(r"\]\((?!https?://|#|mailto:)([^)#]+)[^)]*\)")
 
 
@@ -40,7 +41,7 @@ def main() -> None:
             else:
                 readme.write_text(new)
     for doc in ROOT.rglob("*.md"):
-        for target in LINK.findall(doc.read_text()):
+        for target in LINK.findall(FENCE.sub("", doc.read_text())):
             if not (doc.parent / target).exists():
                 problems.append(f"broken link in {doc.relative_to(ROOT)}: {target}")
     for test in ROOT.glob("exercises/*/*_test.go"):

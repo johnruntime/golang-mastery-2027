@@ -7,7 +7,7 @@
 
 A free, open-source course that teaches Go through programs you can run, exercises that are graded by tests, and projects.
 
-> **Status:** Module 1 (13 lessons), 8 lessons of Module 2, two projects and one system design case study are ready. The other modules are [planned](ROADMAP.md).
+> **Status:** Module 1 (13 lessons), 11 lessons of Module 2, two projects and one system design case study are ready. The other modules are [planned](ROADMAP.md).
 
 ## Contents
 
@@ -113,6 +113,9 @@ Fork the repository and tick these off.
 - [ ] [Fan-out and Fan-in](02-advanced-go/06-fan-in-fan-out/README.md)
 - [ ] [Race Conditions and Atomics](02-advanced-go/07-race-conditions/README.md)
 - [ ] [Deadlocks](02-advanced-go/08-deadlocks/README.md)
+- [ ] [Context in Depth](02-advanced-go/09-context/README.md)
+- [ ] [Generics](02-advanced-go/10-generics/README.md)
+- [ ] [Reflection](02-advanced-go/11-reflection/README.md)
 
 ## Projects
 

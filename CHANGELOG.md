@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Advanced Go: context, generics, reflection
 - Advanced Go: worker pools, fan-in/out, races, deadlocks
 - Concurrent link checker project
 - Advanced Go: four concurrency lessons

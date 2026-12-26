@@ -10,5 +10,8 @@ Finish [Module 1](../01-go-fundamentals/README.md) first.
 6. [Fan-out and Fan-in](06-fan-in-fan-out/README.md)
 7. [Race Conditions and Atomics](07-race-conditions/README.md)
 8. [Deadlocks](08-deadlocks/README.md)
+9. [Context in Depth](09-context/README.md)
+10. [Generics](10-generics/README.md)
+11. [Reflection](11-reflection/README.md)
 
-Then build the [link checker project](../09-real-world-projects/01-cli-tool/README.md).
+Also build the [link checker project](../09-real-world-projects/01-cli-tool/README.md).

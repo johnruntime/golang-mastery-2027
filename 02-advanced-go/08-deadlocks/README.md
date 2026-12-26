@@ -119,4 +119,4 @@ Money transfers and any code that updates two shared objects.
 
 ## What Comes Next
 
-Build the [link checker](../../09-real-world-projects/01-cli-tool/README.md).
+Build the [link checker](../../09-real-world-projects/01-cli-tool/README.md), then continue with [Context in Depth](../09-context/README.md).
