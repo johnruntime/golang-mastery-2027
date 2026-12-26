@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 
-	"github.com/john54343/go-course/01-go-fundamentals/12-packages-and-modules/mathx"
+	"github.com/johnruntime/golang-mastery-2027/01-go-fundamentals/12-packages-and-modules/mathx"
 )
 
 func main() {

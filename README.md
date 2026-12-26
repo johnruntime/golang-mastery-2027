@@ -1,8 +1,8 @@
-# go-course
+# Golang Mastery 2027
 
 ![Go Course banner: a stepped path from first program to system design](assets/banners/banner.svg)
 
-[![CI](https://github.com/john54343/go-course/actions/workflows/ci.yml/badge.svg)](https://github.com/john54343/go-course/actions/workflows/ci.yml)
+[![CI](https://github.com/johnruntime/golang-mastery-2027/actions/workflows/ci.yml/badge.svg)](https://github.com/johnruntime/golang-mastery-2027/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A free, open-source course that teaches Go through programs you can run, exercises that are graded by tests, and projects.
@@ -42,8 +42,8 @@ Basic computer and terminal skills. No Go experience needed.
 2. Clone and run:
 
 ```bash
-git clone https://github.com/john54343/go-course.git
-cd go-course/01-go-fundamentals/01-installation
+git clone https://github.com/johnruntime/golang-mastery-2027.git
+cd golang-mastery-2027/01-go-fundamentals/01-installation
 go run .
 ```
 
@@ -118,6 +118,6 @@ Fork the repository and tick these off.
 
 ## Contributing and community
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md). Questions and corrections go in [GitHub issues](https://github.com/john54343/go-course/issues). Report security problems as described in [SECURITY.md](SECURITY.md).
+Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md). Questions and corrections go in [GitHub issues](https://github.com/johnruntime/golang-mastery-2027/issues). Report security problems as described in [SECURITY.md](SECURITY.md).
 
 Licensed under [MIT](LICENSE).

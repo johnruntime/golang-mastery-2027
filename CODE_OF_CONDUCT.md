@@ -6,4 +6,4 @@ This project should be a good place to learn, especially for beginners.
 
 **Not accepted:** harassment, discrimination, personal attacks, publishing private information, or unwanted sexual attention.
 
-**Reporting:** contact the repository owner [@john54343](https://github.com/john54343). For serious abuse, you can also use GitHub's [report abuse](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam) process. Maintainers may edit or remove content and block participants.
+**Reporting:** contact the repository owner [@johnruntime](https://github.com/johnruntime). For serious abuse, you can also use GitHub's [report abuse](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam) process. Maintainers may edit or remove content and block participants.

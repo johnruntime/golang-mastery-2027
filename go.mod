@@ -1,3 +1,3 @@
-module github.com/john54343/go-course
+module github.com/johnruntime/golang-mastery-2027
 
 go 1.25
